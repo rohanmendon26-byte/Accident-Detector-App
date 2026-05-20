@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#050505">
+
+    <!-- Main Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/glitch_card_bg"
+        android:padding="24dp">
+
+        <!-- Header Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="12dp">
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#00F2EA"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/secure_access"
+                android:textColor="#00F2EA"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:fontFamily="monospace"/>
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#FF0000"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1A00F2EA"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Username Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/username_label"
+
+            android:textColor="#00F2EA"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:fontFamily="monospace"/>
+
+        <!-- Username Input -->
+        <EditText
+            android:id="@+id/username"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp"
+            android:autofillHints="username"
+            android:background="@drawable/glitch_input_bg"
+            android:hint="@string/username_hint"
+            android:textColorHint="#44E5E5E5"
+            android:inputType="text"
+            android:padding="12dp"
+            android:textColor="#E5E5E5"
+            android:fontFamily="monospace"/>
+
+        <!-- Password Label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/access_key"
+            android:textColor="#00F2EA"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:fontFamily="monospace"/>
+
+        <!-- Password Input -->
+        <EditText
+            android:id="@+id/password"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:autofillHints="password"
+            android:background="@drawable/glitch_input_bg"
+            android:hint="@string/password_hint"
+            android:textColorHint="#44E5E5E5"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#E5E5E5"
+            android:fontFamily="monospace"/>
+
+        <!-- Login Button -->
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="#00F2EA"
+            android:text="@string/initiate_connection"
+            android:textColor="#0D0D0D"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1"
+            android:fontFamily="monospace"/>
+
+    </LinearLayout>
+
+</LinearLayout>

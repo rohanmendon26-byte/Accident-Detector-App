@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0D0D0D">
+
+    <!-- Card -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/glitch_card_bg"
+        android:padding="24dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="12dp">
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#00F2EA"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/accident_alert"
+                android:textColor="#00F2EA"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:fontFamily="monospace"/>
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#FF0000"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1A00F2EA"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Warning Icon + Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/warning_icon"
+            android:textColor="#FF0000"
+            android:textSize="48sp"
+            android:gravity="center"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/accident_detected"
+            android:textColor="#00F2EA"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.1"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/are_you_ok"
+            android:textColor="#E5E5E5"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Countdown -->
+        <TextView
+            android:id="@+id/countdownText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/countdown_default"
+            android:textColor="#A855F7"
+            android:textSize="14sp"
+            android:gravity="center"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- YES Button -->
+        <Button
+            android:id="@+id/yesBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/yes_ok"
+            android:textColor="#0D0D0D"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.1"
+            android:backgroundTint="#00F2EA"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- NO Button -->
+        <Button
+            android:id="@+id/noBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="@string/no_sos"
+            android:textColor="#00F2EA"
+            android:textStyle="bold"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.1"
+            android:backgroundTint="#1A00F2EA"/>
+
+    </LinearLayout>
+</LinearLayout>

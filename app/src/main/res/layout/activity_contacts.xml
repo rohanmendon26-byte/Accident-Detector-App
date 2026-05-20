@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#050505">
+
+    <!-- CYBER CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/glitch_card_bg"
+        android:padding="24dp">
+
+        <!-- TOP BAR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingBottom="12dp">
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#00F2EA"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/add_emergency_contact"
+                android:textColor="#00F2EA"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.15"
+                android:fontFamily="monospace"/>
+
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#FF0000"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+            <View
+                android:layout_width="8dp"
+                android:layout_height="8dp"
+                android:background="#333333"
+                android:layout_marginStart="4dp"/>
+
+        </LinearLayout>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1A00F2EA"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- NAME LABEL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/name_label"
+            android:textColor="#00F2EA"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:fontFamily="monospace"/>
+
+        <!-- NAME INPUT -->
+        <EditText
+            android:id="@+id/nameInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="20dp"
+            android:background="@drawable/glitch_input_bg"
+            android:hint="@string/name_hint"
+            android:textColor="#E5E5E5"
+            android:textColorHint="#44E5E5E5"
+            android:padding="12dp"
+            android:inputType="textPersonName"
+            android:autofillHints="name"
+            android:fontFamily="monospace"/>
+
+        <!-- PHONE LABEL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/phone_label"
+            android:textColor="#00F2EA"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:fontFamily="monospace"/>
+
+        <!-- PHONE INPUT -->
+        <EditText
+            android:id="@+id/phoneInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/glitch_input_bg"
+            android:hint="@string/phone_hint"
+            android:textColor="#E5E5E5"
+            android:textColorHint="#44E5E5E5"
+            android:padding="12dp"
+            android:inputType="phone"
+            android:autofillHints="phone"
+            android:fontFamily="monospace"/>
+
+        <!-- Divider -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1A00F2EA"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- SAVE BUTTON -->
+        <Button
+            android:id="@+id/saveBtn"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="@string/save_contact"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="#0D0D0D"
+            android:backgroundTint="#00F2EA"
+            android:letterSpacing="0.1"
+            android:fontFamily="monospace"/>
+
+    </LinearLayout>
+
+</LinearLayout>
